@@ -23,9 +23,9 @@
                 <!-- Cột 3 -->
                 <div class="col-md-4 mb-3">
                     <h5>Thông tin sinh viên</h5>
-                    <p class="mb-1">Họ tên: Nguyễn Thành Sang</p>
-                    <p class="mb-1">MSSV: 22123456</p>
-                    <p class="mb-0">Email: nguyenthanhsang@example.com</p>
+                    <p class="mb-1">Họ tên: Nguyễn Thanh Sang</p>
+                    <p class="mb-1">MSSV: 2125110109</p>
+                    <p class="mb-0">Email: thanhsangnguyen.it@gmail.com</p>
                 </div>
             </div>
 

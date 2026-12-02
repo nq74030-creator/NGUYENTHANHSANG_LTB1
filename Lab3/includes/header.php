@@ -38,9 +38,12 @@
                             <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Liên kết 3</a>
                         </li>
                     </ul>
-                    <form class="d-flex" action="" method="GET">
-                        <input class="form-control me-2" type="search" name="keyword" placeholder="Nhập ..." aria-label="Search">
+                    <form class="d-flex" action="index.php" method="GET">
+                        <input class="form-control me-2" type="search" name="keyword" placeholder="Nhập mã hoặc tên SP..." value="<?= htmlspecialchars($_GET['keyword'] ?? '') ?>" aria-label="Search">
                         <button class="btn btn-outline-success" type="submit">Tìm</button>
+                        <?php if (!empty($_GET['keyword'])): ?>
+                            <a href="index.php" class="btn btn-outline-light ms-2">Xóa</a>
+                        <?php endif; ?>
                     </form>
                 </div>
             </div>
