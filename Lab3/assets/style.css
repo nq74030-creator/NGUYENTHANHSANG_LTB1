@@ -1,0 +1,13 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main section h2 {
+    font-weight: 600;
+    color: #212529;
+}
+
+footer a:hover {
+    text-decoration: underline !important;
+    color: #adb5bd !important;
+}
