@@ -6,7 +6,7 @@ $studentDAO = new StudentDAO();
 $errors = [];
 $values = ["studentCode" => "", "fullName" => "", "phone" => "", "gender" => "Nam"];
 
-// Xử lý dữ liệu nếu người dùng nhấn nút Lưu
+
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $values = readStudentForm();
     $errors = validateStudent($values, $studentDAO);

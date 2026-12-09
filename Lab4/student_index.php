@@ -1,3 +1,4 @@
+
 <?php
 require_once __DIR__ . "/dao/StudentDAO.php";
 
@@ -12,7 +13,7 @@ require_once __DIR__ . "/includes/header.php";
         <div class="d-flex justify-content-between mb-3">
             <h4>Danh sách sinh viên</h4>
 
-            <a href="student_add.php" class="btn btn-primary">
+            <a href="#" class="btn btn-primary">
                 Thêm sinh viên
             </a>
         </div>
@@ -25,42 +26,56 @@ require_once __DIR__ . "/includes/header.php";
                     <th>Họ và tên</th>
                     <th>Điện thoại</th>
                     <th>Giới tính</th>
-                    <th width="220">Thao tác</th>
+                    <th width="180">Thao tác</th>
                 </tr>
             </thead>
 
             <tbody>
-                <?php foreach ($students as $key => $student) { ?>
+                <?php
+                foreach ($students as $key => $student) {
+                ?>
                     <tr>
                         <td><?= $key + 1; ?></td>
-                        <td><?= htmlspecialchars($student->studentCode); ?></td>
-                        <td><?= htmlspecialchars($student->fullName); ?></td>
-                        <td><?= htmlspecialchars($student->phone ?? ""); ?></td>
-                        <td><?= htmlspecialchars($student->gender); ?></td>
+
                         <td>
-                            <a href="student_detail.php?id=<?= $student->id; ?>"
-                               class="btn btn-info btn-sm">Chi tiết</a>
+                            <?= htmlspecialchars($student->studentCode); ?>
+                        </td>
 
-                            <a href="student_edit.php?id=<?= $student->id; ?>"
-                               class="btn btn-warning btn-sm">Sửa</a>
+                        <td>
+                            <?= htmlspecialchars($student->fullName); ?>
+                        </td>
 
-                            <form action="student_delete.php" method="post" class="d-inline"
-                                  onsubmit="return confirm('Bạn có chắc muốn xóa sinh viên này?');">
+                        <td>
+                            <?= htmlspecialchars($student->phone); ?>
+                        </td>
+
+                        <td>
+                            <?= htmlspecialchars($student->gender); ?>
+                        </td>
+
+                        <td>
+                            <a href="student_detail.php?id=<?= $student->id; ?>" class="btn btn-info btn-sm">
+                                Chi tiết
+                            </a>
+
+                            <a href="student_edit.php?id=<?= $student->id; ?>" class="btn btn-warning btn-sm">
+                                Sửa
+                            </a>
+
+                           <form action="student_delete.php" method="post" class="d-inline"
+                                onsubmit="return confirm('Bạn có chắc muốn xóa sinh viên này?');">
                                 <input type="hidden" name="id" value="<?= $student->id; ?>">
                                 <button type="submit" class="btn btn-danger btn-sm">Xóa</button>
                             </form>
                         </td>
                     </tr>
-                <?php } ?>
-
-                <?php if (empty($students)) { ?>
-                    <tr>
-                        <td colspan="6" class="text-center text-muted">Chưa có sinh viên nào.</td>
-                    </tr>
-                <?php } ?>
+                <?php
+                }
+                ?>
             </tbody>
         </table>
     </section>
 </main>
-
-<?php require_once __DIR__ . "/includes/footer.php"; ?>
+<?php
+require_once __DIR__ . "/includes/footer.php";
+?>

@@ -1,5 +1,5 @@
 <?php
-// Biến cần có: $title, $errors (mảng), $values (mảng), $submitLabel
+
 ?>
 <main class="container my-4">
     <h2><?= htmlspecialchars($title) ?></h2>

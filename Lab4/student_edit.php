@@ -4,7 +4,7 @@ require_once __DIR__ . "/includes/student_validate.php";
 
 $studentDAO = new StudentDAO();
 
-// Nhận id từ URL và kiểm tra sinh viên có tồn tại hay không
+
 if (!isset($_GET["id"])) {
     header("Location: student_index.php");
     exit;
@@ -16,7 +16,7 @@ $errors = [];
 $values = ["studentCode" => "", "fullName" => "", "phone" => "", "gender" => "Nam"];
 
 if ($student !== null) {
-    // Hiển thị thông tin hiện tại lên form
+
     $values = [
         "studentCode" => $student->studentCode,
         "fullName"    => $student->fullName,
