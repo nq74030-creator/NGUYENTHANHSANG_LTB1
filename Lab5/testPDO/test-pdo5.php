@@ -2,7 +2,7 @@
 header("Content-Type: text/html; charset=UTF-8");
 
 $server = "localhost\\SQLEXPRESS";
-$database = "trantruongminhhoa_mydb1";
+$database = "nguyenthanhsang_mydb1";
 
 $username = null;
 $password = null;

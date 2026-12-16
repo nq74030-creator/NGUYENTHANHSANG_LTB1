@@ -4,7 +4,7 @@ require_once __DIR__ . "/../models/Student.php";
 
 $host = "localhost";
 $port = 3306;
-$database = "trantruongminhhoa_mydb2";
+$database = "nguyenthanhsang_mydb1";
 $username = "root";
 $password = "";
 
