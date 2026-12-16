@@ -22,7 +22,7 @@ try {
         $stmt = $conn->prepare("SELECT * FROM students ORDER BY id");
         $stmt->execute();
     } else {
-        // Named Parameter :name. addcslashes để % và _ được tìm như ký tự thường
+
         $stmt = $conn->prepare("SELECT * FROM students WHERE fullname LIKE :name ORDER BY id");
         $stmt->execute([":name" => "%" . addcslashes($keyword, "%_\\") . "%"]);
     }
